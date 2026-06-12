@@ -1,0 +1,295 @@
+/*.gasoek-one-regular {
+  font-family: "Gasoek One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.kedebideri-regular {
+  font-family: "Kedebideri", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+5b4b8a
+cebb11
+
+a79be5
+cdbff2
+e6e0fa
+f3f1ff
+
+fab fa-steam
+*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+#Inicio {
+    background-image: url(../imagenes/Fondo1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #fff;
+}
+
+.kidI {
+    max-width: 110%;
+    height: auto;
+    display: block;
+    padding-top: 5%;
+}
+
+.logo {
+    max-width: 100%;
+    height: auto;
+    display: block;
+
+}
+
+.nav-link{
+
+    font-weight: 300;
+    font-family: "Kedebideri", sans-serif;
+    color: #ffffff;
+    
+}
+
+.Bienvenido {
+
+    font-family: "Gasoek One", sans-serif;
+    text-align: center;
+    font-size: clamp(2rem, 5vw, 4rem);
+    line-height: 1.5;
+    padding: 0% 15%;
+}
+
+.asentoV {
+    color: #cebb11;
+}
+
+.subB {
+    font-family: "Kedebideri", sans-serif;
+    text-align: center;
+    font-size: clamp(1rem, 2vw, 1rem);
+    line-height: 1.5;
+    padding: 0% 15%;
+}
+
+.espacio-titulo {
+    padding: 0% 0%;
+}
+
+.titulo2{
+
+    font-family: "Gasoek One", sans-serif;
+    font-size: clamp(1.5rem, 4vw, 1rem);
+    line-height: 1.5;
+    padding: 0% 0%;
+    color: #5b4b8a;
+}
+
+.titulo3{
+
+    font-family: "Kedebideri", sans-serif;
+    font-size: clamp(2rem, 2vw, 1rem);
+    font-weight: 800;
+    color: rgb(27, 27, 27);
+}
+
+.titulo4{
+
+    font-family: "Kedebideri", sans-serif;
+    font-size: clamp(2rem, 2vw, 1rem);
+    font-weight: 500;
+    color: rgb(27, 27, 27);
+
+}
+
+.textoC{
+
+    font-family: "Kedebideri", sans-serif;
+    font-size: clamp(1rem, 2vw, 1rem);
+    font-weight: 200;
+    color: rgb(75, 75, 75);  
+    text-align: center;
+}
+
+.textoJ{
+
+    font-family: "Kedebideri", sans-serif;
+    font-size: clamp(1rem, 2vw, 1rem);
+    font-weight: 200;
+    color: rgb(75, 75, 75);  
+    text-align: justify;
+}
+
+#carruselCondiciones .carousel-item{
+
+    background-color: #e6e0fa;
+    transition: opacity 0.8s ease-in-out !important;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#ascensorCotidianos .carousel-item{
+
+    background-color: #e6e0fa;
+    transition: opacity 0.8s ease-in-out !important;
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#ascensorProfesionales .carousel-item {
+
+    background-color: #e6e0fa;
+    transition: opacity 0.8s ease-in-out !important;
+    min-height: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.boton-flotante {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #cebb11;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    z-index: 1000;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.boton-flotante:hover {
+    transform: translateY(-5px);
+    color: white;
+}
+
+.separacion{
+
+    background-image: url(../imagenes/Fondo2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.banner-comunidad {
+    position: relative; 
+    background-color: #5b4b8a; 
+    height: 250px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+
+.banner-comunidad h1 {
+    position: relative;
+    z-index: 10;
+    color: #cebb11;
+    font-size: clamp(2rem, 1vw, 3rem);
+    font-family: "Kedebideri", sans-serif;
+    font-weight: 800;
+    text-align: center;
+}
+
+.banner-comunidad::before,
+.banner-comunidad::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%); 
+    width: 40vw; 
+    height: 40vw; 
+    border: 4vw solid #e6e0fa;
+    border-radius: 50%; 
+    z-index: 1; 
+}
+
+.banner-comunidad::before {
+    left: -10vw; 
+}
+
+
+.banner-comunidad::after {
+    right: -10vw;
+}
+
+@media (max-width: 768px) {
+    .banner-comunidad::before,
+    .banner-comunidad::after {
+        width: 120vw;  
+        height: 120vw;
+        border-width: 15vw; 
+    }
+
+    .banner-comunidad::before {
+        left: -80vw; 
+    }
+
+    .banner-comunidad::after {
+        right: -80vw;
+    }
+}
+
+.fondo-comunidad {
+
+    background-image: linear-gradient(rgba(154, 140, 190, 0.85), rgba(154, 140, 190, 0.85)), url(../imagenes/Fondo\ 3.jpg);
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+}
+
+.nombres {
+
+    font-family: "Kedebideri", sans-serif;
+    font-size: clamp(2rem, 2vw, 1rem);
+    font-weight: 800;
+    color: #5b4b8a;
+
+}
+
+.comunidadC{
+
+    font-family: "Kedebideri", sans-serif;
+    font-size: clamp(1rem, 2vw, 1rem);
+    font-weight: 200;
+    color: rgb(75, 75, 75);  
+    text-align: center;
+    font-style: italic;
+
+}
+
+@media (max-width: 768px) {
+    .img-desvanecida {
+        -webkit-mask-image: linear-gradient(to bottom, black 65%, transparent 100%);
+        mask-image: linear-gradient(to bottom, black 65%, transparent 100%);
+    }
+}
+
+.icono-footer {
+    color: #5b4b8a;
+    font-size: 1.8rem; 
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.icono-footer:hover {
+    color: #cebb11;
+    transform: translateY(-5px) scale(1.1);
+}
